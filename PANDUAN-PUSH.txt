@@ -1,0 +1,23 @@
+PEMBAGIAN SOURCE JELAJAH KBS
+Anggota: Matahari Dea UIUX Lead Repository
+UI/UX Lead & Repository Owner: file konfigurasi dasar project dan dokumen blueprint/riset. Figma hi-fi, wireframe, prototype, riset pengguna, dan design review tetap dikerjakan/diunggah dari Figma karena file Figma tidak ada di ZIP source.
+
+CARA PUSH:
+1. Clone repository tim yang sudah ditentukan.
+2. Buat branch sendiri, misalnya: feature/nama-anggota.
+3. Ekstrak isi ZIP ini ke folder hasil clone repository (pertahankan struktur folder).
+4. Periksa perubahan dengan `git status`.
+5. Jalankan tes/build yang relevan jika memungkinkan.
+6. Commit hanya file tugasmu, lalu push branch dan buat Pull Request ke main.
+   Contoh:
+   git add .
+   git commit -m "feat: kontribusi [nama/tugas]"
+   git push -u origin feature/nama-anggota
+
+PENTING:
+- ZIP ini adalah pembagian file berdasarkan jobdesc, bukan enam aplikasi/repository yang berdiri sendiri.
+- Semua anggota harus menggabungkan kontribusi ke SATU repository tim yang sama.
+- Jangan membuat repository terpisah untuk setiap ZIP kecuali dosen memang meminta.
+- Jangan langsung menimpa perubahan anggota lain. Jika file konflik/beririsan, koordinasikan melalui Pull Request.
+- File konfigurasi root (package.json, package-lock.json, .gitignore) hanya ditempatkan pada paket Matahari agar tidak ada duplikasi ownership; saat bekerja di clone repo bersama, file tersebut sudah ada di repository.
+- Kredensial, API key, password, token, dan secret tidak boleh di-commit.
